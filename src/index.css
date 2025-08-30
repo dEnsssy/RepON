@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@200..1000&display=swap');
+@import 'tailwindcss';
+
+body {
+  font-family: 'Nunito', sans-serif;
+  font-optical-sizing: auto;
+  background-color: #f4f1e2;
+}
+
+button {
+  cursor: pointer;
+}
